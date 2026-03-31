@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+ <h1> Lista de Exercícios – JavaScript no Navegador ></h1>
+<p> os exercícios codificando em uma página HTML usando a tag &lt;script&gt;  <p>
+<h2> Parte 1 – Declaração de Variáveis (let e const) (4 questões) </h2>
+
+<h4> 1. Declaração com let: </h4>
+<p> Crie uma variável let idade e atribua sua idade. Depois, atribua um novo valor 
+representando a idade daqui a 5 anos. Mostre os dois valores no console: “Minha 
+idade hoje é &lt;idade&gt; e daqui a 5 anos será &lt;nova_idade&gt;” <p>
+
+<h4>    2. Uso de const: </h4>
+<p> a. Declare uma constante PI com valor 3.14159. Tente atribuir outro valor a PI e 
+veja o erro no console. Explique por que isso acontece. 
+b. Declare uma constante SemanasDoAno sem atribuir valor. Na linha seguinte 
+atribua o valor 52. O que ocorre? <p>
+
+<h4> 3. Concatenação de Strings: </h4>
+<p> Crie três variáveis (let nome, let sobrenome, let anoNascimento) e mostre no 
+console a frase: 
+&quot;Olá, meu nome é &lt;nome completo&gt; e eu nasci em &lt;anoNascimento&gt;&quot;. &lt;nome 
+completo&gt; deve ser a concatenação de nome e sobrenome. </p>
+
+<h4> 4. Diferença de Escopo: </h4>
+<p> Declare uma variável let numero = 10 fora de um bloco {}. Dentro do bloco, 
+declare novamente let numero = 20. Mostre o valor da variável dentro e fora do 
+bloco com console.log. </p>
+
+<h2> Parte 2 – Estruturas Condicionais (if, else if, else e operador ternário) (4 questões) </h2>
+<h4> 5. Verificação de Idade: </h4>
+<p> Peça ao usuário (com prompt) sua idade. 
+o Se for menor que 12, mostre &quot;Criança&quot;. 
+o Se estiver entre 12 e 17, mostre &quot;Adolescente&quot;. 
+o Se for maior ou igual a 18, mostre &quot;Adulto&quot;. <p>
+<h4> 6. Número Par ou Ímpar: </h4>
+<p> Receba um número via prompt e use if/else para verificar se é par ou ímpar. <p>
+<h4> 7. Nota de Aluno: </h4>
+<p> Receba uma nota de 0 a 10. 
+o &gt;= 7: &quot;Aprovado&quot;. 
+o &gt;= 5 e &lt; 7: &quot;Recuperação&quot;. 
+o &lt; 5: &quot;Reprovado&quot;. <p>
+<h4> 8. Operador Ternário: </h4>
+<p> Receba um número via prompt e mostre no console: 
+&quot;Positivo&quot; se maior que 0, &quot;Negativo&quot; se menor que 0, ou &quot;Zero&quot; caso contrário, 
+usando apenas operador ternário. <p>
+<h2> Parte 3 – Laços de Repetição (for, while, for...in, for...of) (4 questões) </h2>
+<h4> 9. Tabuada com for: </h4>
+<p> Receba um número e mostre a tabuada de 1 a 10 usando for. <p>
+<h4> 10. Contagem Regressiva com while: </h4>
+<p> Mostre no console a contagem regressiva de 10 até 1 com while. <p>
+<h4> 11. Percorrendo Objetos com for...in: </h4>
+<p> um objeto pessoa com nome, idade e cidade. Use for...in para listar suas 
+propriedades e valores. <p>
+<h4> 12. Percorrendo Arrays com for...of: </h4>
+<p> um array de frutas e use for...of para mostrar cada fruta no console. <p>
+<h2>Parte 4 – Objetos (3 questões) </h2>
+<h4> 13. Criação de Objeto: </h4>
+<p> um objeto carro com propriedades marca, modelo e ano. Mostre todas as 
+propriedades no console, usando uma instrução console.log para cada uma das 
+propriedades. <p>
+<h4> 14. Método em Objeto: </h4>
+<p> Adicione ao objeto carro um método descricao() que retorne uma string: 
+&quot;Marca: &lt;marca&gt;, Modelo: &lt;modelo&gt;, Ano: &lt;ano&gt;&quot;. 
+Chame esse método e mostre o resultado no console. <p>
+<h4> 15. Manipulação de Propriedades: </h4>
+<p> um objeto livro com título e autor. 
+o Adicione dinamicamente a propriedade ano. 
+o Altere o título. 
+o Exclua a propriedade autor. 
+o Mostre o objeto atualizado no console. <p>
+<h2>5 – Arrays com map, filter, sort (4 questões) </h2>
+<h4> 16. Dobrar Valores (map): </h4>
+<p> o array [1, 2, 3, 4, 5], use map para criar um novo array com cada número 
+dobrado. <p>
+<h2> 17. Filtrar Números Pares (filter): </h2>
+<p> Dado o array [10, 15, 20, 25, 30], use filter para criar um array apenas com 
+números pares. <p>
+<h4> 18. Ordenação (sort): </h4>
+<p> Dado o array [5, 1, 9, 3, 7], ordene-o em ordem crescente usando sort. <p>
+<h4> 19. Encadeando Métodos: </h4>
+<p> Dado o array [2, 5, 8, 11, 14], use filter para selecionar apenas os números 
+maiores que 5 e depois map para multiplicá-los por 2. Mostre o resultado final. <p>
+<h4> 20. Refaça os exercícios que precisam de entrada de dados substituindo o prompt por 
+um formulário. Também faça com que a resposta apareça na própria página HTML 
+em lugar do console. </h4>
+<h2>Parte 6 – Controle de Fila de Atendimento </h2>
+<h4> 21. Escreva um programa para controlar uma fila de atendimento, deve guardar o 
+nome da pessoa ao clicar no botão &quot;entrar na fila&quot; e inserir no final de uma fila. </h4>
+<p> Quando a pessoa for atendida, deve clicar no botão &quot;atender&quot; que vai retirar o 
+nome da pessoa que está no primeiro lugar na fila. Também guarde a data e hora 
+que a pessoa entrou na fila (use Date.now() para obter essa informação . Veja 
+como formatar a data usando Intl.DateTimeFormat). 
+Quando ela for atendida (retirada da fila), deve calcular quanto tempo levou para 
+ser atendida.  
+Use vetores para armazenar as informações. Para inserir no final da fila use o 
+método &quot;push()&quot; e para remover do início da fila use o método &quot;shift()&quot; . Crie um 
+vetor para armazenar o nome e a hora (hora, minutos e segundos) que a pessoa 
+entrou na fila. Em outro vetor armazene o nome, data e hora que pessoa entrou na 
+fila, data e hora que foi atendida e quanto tempo demorou para ser atendida.  
+Cada vez que uma pessoa entrar na fila ou for atendida deve exibir os dados 
+armazenados nos dois vetores.<p>
+</body>
+</html>
